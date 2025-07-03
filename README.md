@@ -30,6 +30,7 @@ Action Items:
 - identify if exit angle is clockwise or counter clockwise of theoretical straight
 - output if serve was side
 - implement loading txt data for ball trajectory
+- save figures in sequence and create a gif of frames with overlayed graphics and stats
 
 
 
