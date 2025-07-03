@@ -17,10 +17,20 @@ Output:
 
 
 Action Items:
-- Get user input to "front of net" (server starting stance midpoint)
-- Get tangent of path line as it crosses out of net area to identify entry and exit angle
 - Based on entry angle, split net polygon into thirds and detect "side" pocket
-- Get button to indicate when the net has been hit
+- based on fitted straight line that plots correctly, determine a "straight exit angle"
+- plot everything - add to velcotity/net hit function to also plot 
+	front of net
+	entry angle
+	exit angle
+	straight angle as dotted line
+	straight exit angle
+	net polygon split into color coded thirds
+- identify which third the net hit is in and print
+- identify if exit angle is clockwise or counter clockwise of theoretical straight
+- output if serve was side
+- implement loading txt data for ball trajectory
+
 
 
 TODO later:
