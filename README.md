@@ -17,20 +17,7 @@ Output:
 
 
 Action Items:
-- Based on entry angle, split net polygon into thirds and detect "side" pocket
-- based on fitted straight line that plots correctly, determine a "straight exit angle"
-- plot everything - add to velcotity/net hit function to also plot 
-	front of net
-	entry angle
-	exit angle
-	straight angle as dotted line
-	straight exit angle
-	net polygon split into color coded thirds
-- identify which third the net hit is in and print
-- identify if exit angle is clockwise or counter clockwise of theoretical straight
-- output if serve was side
-- implement loading txt data for ball trajectory
-- save figures in sequence and create a gif of frames with overlayed graphics and stats
+- implement loading txt data for ball trajectory, and other user input
 
 
 
