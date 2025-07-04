@@ -17,14 +17,15 @@ Output:
 
 
 Action Items:
-- implement loading txt data for ball trajectory, and other user input
+- automate net polygon with computer vision or hybrid where you draw a circle and it corrects to fit the net you are circling
+- automatically find the center of the ball in each frame
+- Aggregate stats for several serves or set of serves to do
 
 
 
 TODO later:
 - automatically find the center of the ball in each frame
 - automatically find net and be able to adjust if move
-- automatically know if the serve is side or not
 - automatically know which frame the ball has hit net based on net tracking
 - auto rim detection (idk how maybe with sound maybe with net movement) (maybe hybrid approach where it trys to guess but ultimately user can correct)
 - no drop zone detection
