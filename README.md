@@ -18,7 +18,7 @@ Output:
 
 Action Items:
 - automate net polygon with computer vision or hybrid where you draw a circle and it corrects to fit the net you are circling
-- automatically find the center of the ball in each frame
+- automatically find the center of the ball in each frame (experimental atm) (possibly)
 - Aggregate stats for several serves or set of serves to do
 
 
