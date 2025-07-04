@@ -35,6 +35,8 @@ TODO later:
 - height detection and estimating if the serve will be high
 - 3d video of balls estimated path
 - Pose detection and timing for accuracy of fakes and window of time for receiver to know
+- maybe have area of ball instead of center
+- maybe have track all the frames the ball is touching the net rather than the first and change how the velocity after net it calculated bc ball slows down on net but can speed up coming of dependent on spin so averaging velocity with frames its touching net may be inaccurate to the speed it comes off
 
 
 
