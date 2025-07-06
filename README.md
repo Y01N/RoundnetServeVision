@@ -20,7 +20,17 @@ Action Items:
 - automate net polygon with computer vision or hybrid where you draw a circle and it corrects to fit the net you are circling
 - automatically find the center of the ball in each frame (experimental atm)
 - categorize serve as cut, jam, reverse
-- Aggregate stats for several serves or set of serves to do
+- Aggregate stats for several serves or set of serves to do:
+   - sorting serves by third, by spin
+   - indexing serves by speed or change in speed
+   - hit percentage
+   - pie chart of serves by type and by type of goodness
+
+
+- add manual bad serve detection
+- store data field for why serve is bad
+- store third idx
+- store if serve is cut, jam, reverse
 
 
 
@@ -41,8 +51,10 @@ TODO later:
 
 
 Known issues:
- - issues in tracking ball with background detection: see 0002.mp4
+ - issues in tracking ball with background detection: see 0002.mp4, 0005.mp4
  - issues with analysis ending early or not finding the exit point: see 0002.mp4
+
+Videos that work properly: 0001,0003,0004
 
 ## Usage
 
