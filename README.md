@@ -18,7 +18,8 @@ Output:
 
 Action Items:
 - automate net polygon with computer vision or hybrid where you draw a circle and it corrects to fit the net you are circling
-- automatically find the center of the ball in each frame (experimental atm) (possibly)
+- automatically find the center of the ball in each frame (experimental atm)
+- categorize serve as cut, jam, reverse
 - Aggregate stats for several serves or set of serves to do
 
 
@@ -39,7 +40,9 @@ TODO later:
 - maybe have track all the frames the ball is touching the net rather than the first and change how the velocity after net it calculated bc ball slows down on net but can speed up coming of dependent on spin so averaging velocity with frames its touching net may be inaccurate to the speed it comes off
 
 
-
+Known issues:
+ - issues in tracking ball with background detection: see 0002.mp4
+ - issues with analysis ending early or not finding the exit point: see 0002.mp4
 
 ## Usage
 
