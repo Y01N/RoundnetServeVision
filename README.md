@@ -51,11 +51,11 @@ TODO later:
 
 
 Known issues:
- - issues in tracking ball with background detection (stops too early): see 0002.mp4, 0005.mp4, 0009, 0010
- - issues with analysis ending early or not finding the exit point: see 0002.mp4
- - ball detection starts too late so entry point is exit point and exit point is nothing: 0006.mp4
+ - issues in plotting net hit (stops too early): see 0005.mp4
+ - 0010.mp4
+ - skip past net polygon exit point i think - 0011
 
-Videos that work properly: 0001,0003,0004,0007,0008
+Videos that work properly: 0001,0002,0003,0004,0006,0007,0008,0009
 
 ## Usage
 
