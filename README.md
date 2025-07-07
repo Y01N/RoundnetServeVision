@@ -4,7 +4,7 @@ From a birdseye video of a roundnet serve, RSV can detect the trajectory and spe
 It then can determine whether or not the serve is legal or not and provide stats such as velocity and change in angle.
 This project has applications in tracking the quality of one's own serves and potentially could be used to help referee Roundnet games.
 
-![Serve Analysis](plotted_serves/0002_serve_analysis.gif)
+<img src="plotted_serves/0002_serve_analysis.gif" alt="Serve Analysis" width="400"/>
 
 
 ## Usage
